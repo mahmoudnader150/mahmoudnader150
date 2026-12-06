@@ -28,7 +28,7 @@ name:      Mahmoud Nader
 role:      Software Engineer @ IBM
 location:  Egypt
 education: B.Sc. Information Systems, Faculty of Computers and AI, Cairo University (2020 - 2024)
-focus:     [backend, full-stack, scalable web and mobile apps, software architecture]
+focus:     [AI, backend, full-stack, scalable web and mobile apps, software architecture]
 enjoys:    solving complex problems with efficient code and learning new technologies
 ```
 
